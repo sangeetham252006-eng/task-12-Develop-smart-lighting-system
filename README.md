@@ -1,4 +1,4 @@
-# Task 12 - Smart Lighting System
+# Task 12 - Develop Smart Lighting System
 
 ## Objective
 To develop an automatic smart lighting system using Arduino and LDR sensor module. The LED automatically turns ON in darkness and turns OFF in bright light.
